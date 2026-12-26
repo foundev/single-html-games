@@ -1,2 +1,15 @@
 # single-html-games
-Just fun proof of concepts in a single html file. Do not expect anything advanced graphically . Lots of three.js 
+Just fun proof of concepts in a single html file. Do not expect anything advanced graphically . Lots of three.js
+
+Open `index.html` in a browser and click a game. There is nothing to install or build, and it all works offline. Progress saves in the browser.
+
+| Game | File | What it is |
+| --- | --- | --- |
+| Pennant Fever '89 | `baseball.html` | NES-style baseball team manager: seasons, rookie drafts, trades, training, pitch-by-pitch games |
+| Rum Row 1926 | `gangster.html` | Turn-based gangster simulator on a 3D city map |
+| Embers of Thornwick | `rpg.html` | Isometric party RPG, real-time with pause, d20 rules |
+| Farline | `space.html` | Single-player space sandbox: mining, trade, missions, combat, industry |
+
+Each game is one self-contained file. The three.js games carry a copy of three.js r160 (MIT) in their first `<script>` block; the game code is the second block.
+
+To add a game, drop in a new `.html` file and add a card to `index.html`.
