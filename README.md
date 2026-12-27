@@ -7,9 +7,11 @@ Open `index.html` in a browser and click a game. There is nothing to install or 
 | --- | --- | --- |
 | Pennant Fever '89 | `baseball.html` | NES-style baseball team manager: seasons, rookie drafts, trades, training, pitch-by-pitch games |
 | Rum Row 1926 | `gangster.html` | Turn-based gangster simulator on a 3D city map |
-| Embers of Thornwick | `rpg.html` | Isometric party RPG, real-time with pause, d20 rules |
+| Embers of Thornwick | `rpg.html` | Isometric action RPG with a party: animated combat with pause, d20 rules, magic loot |
 | Farline | `space.html` | Single-player space sandbox: mining, trade, missions, combat, industry |
 
 Each game is one self-contained file. The three.js games carry a copy of three.js r160 (MIT) in their first `<script>` block; the game code is the second block.
+
+Embers of Thornwick also carries its models and animations inside the file, all CC0: characters, skeletons and dungeon pieces by [Kay Lousberg (KayKit)](https://kaylousberg.com), and the village, trees, wolf and props by [Quaternius](https://quaternius.com).
 
 To add a game, drop in a new `.html` file and add a card to `index.html`.
